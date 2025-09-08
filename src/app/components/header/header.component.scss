@@ -1,0 +1,14 @@
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 10px;
+  box-shadow: 0px -10px 24px 0px #000;
+
+  .time {
+    padding: 10px;
+    background-color: #f7cac9;
+    border-radius: 20px;
+    font-size: 1.6rem;
+  }
+}

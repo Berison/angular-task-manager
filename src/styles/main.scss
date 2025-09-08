@@ -1,0 +1,20 @@
+:root {
+  --bg-color: #fff;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-color: #121212;
+  }
+}
+
+html,
+body {
+  font-size: 10px;
+
+  background-color: var(--bg-color);
+}
+
+* {
+  font-family: "Roboto", sans-serif;
+}

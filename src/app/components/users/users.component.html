@@ -1,0 +1,5 @@
+<div class="users-inner">
+  @for(user of usersList$ | async; track user.id) {
+  <tm-user [user]="user" (clicked)="userChanged($event)" />
+  }
+</div>

@@ -1,0 +1,13 @@
+<ul class="task-list">
+  @for(task of tasks(); track task.id) {
+  <li [class.completed]="task.completed">
+    <strong>{{ task.info.title }}</strong>
+    <p>{{ task.info.message }}</p>
+    @if(!task.completed) {
+    <button type="button" (click)="completeTask(task.id)">
+      Task completed
+    </button>
+    }
+  </li>
+  }
+</ul>

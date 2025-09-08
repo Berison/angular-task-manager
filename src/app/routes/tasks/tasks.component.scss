@@ -1,0 +1,23 @@
+.task-list {
+  li {
+    padding: 20px;
+    border-radius: 20px;
+    background-color: #fdebd0;
+    display: flex;
+    gap: 10px;
+
+    &:not(:last-of-type) {
+      margin-bottom: 20px;
+    }
+
+    &.completed {
+      opacity: 0.4;
+    }
+
+    button {
+      padding: 10px;
+      border-radius: 10px;
+      background-color: #fff;
+    }
+  }
+}
